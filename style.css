@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 60vw;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    animation-name: tester1;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    left: -300px;
+}
+
+p {
+    font-family: "Rubik Storm", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 75px;
+    margin-top: 70px;
+    color: rgb(0, 0, 0);
+}
+
+img {
+    width: 110px;
+    height: 45px;
+    margin-top: 100px;
+    margin-right: 370px;
+}
+@keyframes tester1 {
+    50% {
+        top: 0px;
+        opacity: 1;
+    }
+    100% {
+        left: 122%;
+        display: none;
+    }
+}
+.block {
+    height: 200px;
+    width: 200%;
+    margin: 100px 0;
+    position: relative;
+    overflow: hidden;
+    background: url(doroqa.png);
+    background-position: center;
+    background-size:contain;
+     animation-name: roadanim;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    left: -350px;
+}
+.section {
+    height: 300px;
+    margin: 100px 0;
+    overflow: hidden;
+    position: relative;
+}
+@keyframes roadanim {
+    50% {
+        top: 0px;
+        opacity: 1;
+    }
+    100% {
+        left: -61%;
+    }
+}
